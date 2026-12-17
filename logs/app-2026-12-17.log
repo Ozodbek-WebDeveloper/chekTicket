@@ -8692,3 +8692,282 @@
 [17.12.2026 11:50:47.379] [INFO] [TG_OUT] answerCallbackQuery OK (306ms)
 [17.12.2026 11:50:47.507] [INFO] [TG_OUT] editMessageText OK (121ms) {"chatId":7278456330,"messageId":94}
 [17.12.2026 11:51:21.783] [INFO] [TG_IN] message {"updateId":561181816,"chatId":5887061714,"payload":"📊 Statistika","user":{"userId":5887061714,"username":"oz0dkh","firstName":"_Ozodbek"}}
+[17.12.2026 11:51:21.969] [INFO] [TG_OUT] sendMessage OK (145ms) {"chatId":5887061714}
+[17.12.2026 11:55:00.015] [INFO] [CRON] TICK_START {"activeWatches":94,"totalSaved":98,"uniqueRoutes":71,"concurrency":4}
+[17.12.2026 11:55:00.017] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Angor","date":"2026-12-25"}}
+[17.12.2026 11:55:00.018] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Termez","date":"2026-12-18"}}
+[17.12.2026 11:55:00.018] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Djarkurgan","date":"2026-12-30"}}
+[17.12.2026 11:55:00.018] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4174,"transportType":"train","fromName":"TOSHKENT","toName":"TERMIZ","depDate":"30.12.2026","_updTime":1797490500017}}
+[17.12.2026 11:55:00.596] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (578ms) {"params":{"stationFrom":4201,"stationTo":4174,"transportType":"train","fromName":"TOSHKENT","toName":"TERMIZ","depDate":"30.12.2026","_updTime":1797490500017},"success":true,"itemsCount":2}
+[17.12.2026 11:55:00.596] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Termiz","date":"2026-12-30","watchesInGroup":1,"totalTrips":2,"rawAvailableTrips":0}
+[17.12.2026 11:55:00.597] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Shaxrisabz","date":"2026-12-18"}}
+[17.12.2026 11:55:00.787] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (770ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Angor","date":"2026-12-25"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:00.788] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Angor","date":"2026-12-25","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:00.789] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Shaxrisabz","date":"2026-12-19"}}
+[17.12.2026 11:55:00.808] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (790ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Termez","date":"2026-12-18"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:00.808] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Termiz","date":"2026-12-18","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:00.808] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Denov","toNameEn":"Tashkent","date":"2027-03-01"}}
+[17.12.2026 11:55:00.895] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (877ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Djarkurgan","date":"2026-12-30"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:00.896] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Jarqo'rg'on","date":"2026-12-30","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:00.898] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Shaxrisabz","date":"2026-12-20"}}
+[17.12.2026 11:55:01.228] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (632ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Shaxrisabz","date":"2026-12-18"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:01.229] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Shaxrisabz","date":"2026-12-18","watchesInGroup":2,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:01.230] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4174,"transportType":"train","fromName":"TOSHKENT","toName":"TERMIZ","depDate":"22.12.2026","_updTime":1797490501230}}
+[17.12.2026 11:55:01.439] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (631ms) {"params":{"fromNameEn":"Denov","toNameEn":"Tashkent","date":"2027-03-01"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:01.440] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Denov -> Toshkent","date":"2027-03-01","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:01.441] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Karshi","date":"2026-12-22"}}
+[17.12.2026 11:55:01.462] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (673ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Shaxrisabz","date":"2026-12-19"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:01.463] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Shaxrisabz","date":"2026-12-19","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:01.464] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Termez","date":"2026-12-21"}}
+[17.12.2026 11:55:01.725] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (827ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Shaxrisabz","date":"2026-12-20"},"success":true,"itemsCount":1}
+[17.12.2026 11:55:01.726] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Shaxrisabz","date":"2026-12-20","watchesInGroup":1,"totalTrips":1,"rawAvailableTrips":0}
+[17.12.2026 11:55:01.728] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4196,"stationTo":4201,"transportType":"train","fromName":"JIZZAX","toName":"TOSHKENT","depDate":"22.12.2026","_updTime":1797490501728}}
+[17.12.2026 11:55:01.797] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (567ms) {"params":{"stationFrom":4201,"stationTo":4174,"transportType":"train","fromName":"TOSHKENT","toName":"TERMIZ","depDate":"22.12.2026","_updTime":1797490501230},"success":true,"itemsCount":2}
+[17.12.2026 11:55:01.798] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Termiz","date":"2026-12-22","watchesInGroup":5,"totalTrips":2,"rawAvailableTrips":0}
+[17.12.2026 11:55:01.800] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4196,"transportType":"train","fromName":"TOSHKENT","toName":"JIZZAX","depDate":"22.12.2026","_updTime":1797490501799}}
+[17.12.2026 11:55:02.757] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (957ms) {"params":{"stationFrom":4201,"stationTo":4196,"transportType":"train","fromName":"TOSHKENT","toName":"JIZZAX","depDate":"22.12.2026","_updTime":1797490501799},"success":true,"itemsCount":13}
+[17.12.2026 11:55:02.758] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Jizzax","date":"2026-12-22","watchesInGroup":1,"totalTrips":13,"rawAvailableTrips":8}
+[17.12.2026 11:55:02.899] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (1435ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Termez","date":"2026-12-21"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:02.899] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Termiz","date":"2026-12-21","watchesInGroup":4,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:02.899] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Termez","toNameEn":"Denov","date":"2026-12-17"}}
+[17.12.2026 11:55:02.905] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (1464ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Karshi","date":"2026-12-22"},"success":true,"itemsCount":3}
+[17.12.2026 11:55:02.906] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Qarshi","date":"2026-12-22","watchesInGroup":1,"totalTrips":3,"rawAvailableTrips":0}
+[17.12.2026 11:55:02.908] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Guzar","date":"2026-12-21"}}
+[17.12.2026 11:55:03.076] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (1348ms) {"params":{"stationFrom":4196,"stationTo":4201,"transportType":"train","fromName":"JIZZAX","toName":"TOSHKENT","depDate":"22.12.2026","_updTime":1797490501728},"success":true,"itemsCount":13}
+[17.12.2026 11:55:03.077] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Jizzax -> Toshkent","date":"2026-12-22","watchesInGroup":1,"totalTrips":13,"rawAvailableTrips":7}
+[17.12.2026 11:55:03.141] [INFO] [TG_OUT] sendMessage OK (381ms) {"chatId":8918331935}
+[17.12.2026 11:55:03.141] [INFO] [CRON] NOTIFY_SENT {"watchId":"4c2acd05","chatId":8918331935,"matchedTrips":8,"totalFreeSeats":194}
+[17.12.2026 11:55:03.141] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4177,"stationTo":4367,"transportType":"train","fromName":"SAMARQAND","toName":"ANDIJON","depDate":"25.12.2026","_updTime":1797490503141}}
+[17.12.2026 11:55:03.533] [INFO] [TG_OUT] sendMessage OK (455ms) {"chatId":8918331935}
+[17.12.2026 11:55:03.534] [INFO] [CRON] NOTIFY_SENT {"watchId":"6fff86cb","chatId":8918331935,"matchedTrips":7,"totalFreeSeats":709}
+[17.12.2026 11:55:03.536] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4367,"stationTo":4177,"transportType":"train","fromName":"ANDIJON","toName":"SAMARQAND","depDate":"28.12.2026","_updTime":1797490503535}}
+[17.12.2026 11:55:03.613] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (472ms) {"params":{"stationFrom":4177,"stationTo":4367,"transportType":"train","fromName":"SAMARQAND","toName":"ANDIJON","depDate":"25.12.2026","_updTime":1797490503141},"success":true,"itemsCount":3}
+[17.12.2026 11:55:03.615] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Samarqand -> Andijon","date":"2026-12-25","watchesInGroup":1,"totalTrips":3,"rawAvailableTrips":0}
+[17.12.2026 11:55:03.618] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4360,"transportType":"train","fromName":"TOSHKENT","toName":"QOQON","depDate":"20.12.2026","_updTime":1797490503616}}
+[17.12.2026 11:55:03.985] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (450ms) {"params":{"stationFrom":4367,"stationTo":4177,"transportType":"train","fromName":"ANDIJON","toName":"SAMARQAND","depDate":"28.12.2026","_updTime":1797490503535},"success":true,"itemsCount":2}
+[17.12.2026 11:55:03.986] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Andijon -> Samarqand","date":"2026-12-28","watchesInGroup":1,"totalTrips":2,"rawAvailableTrips":0}
+[17.12.2026 11:55:03.987] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4360,"transportType":"train","fromName":"TOSHKENT","toName":"QOQON","depDate":"21.12.2026","_updTime":1797490503987}}
+[17.12.2026 11:55:04.162] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (545ms) {"params":{"stationFrom":4201,"stationTo":4360,"transportType":"train","fromName":"TOSHKENT","toName":"QOQON","depDate":"20.12.2026","_updTime":1797490503616},"success":true,"itemsCount":4}
+[17.12.2026 11:55:04.163] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Qoqon","date":"2026-12-20","watchesInGroup":1,"totalTrips":4,"rawAvailableTrips":0}
+[17.12.2026 11:55:04.164] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4185,"stationTo":4201,"transportType":"train","fromName":"NAVOIY","toName":"TOSHKENT","depDate":"20.12.2026","_updTime":1797490504163}}
+[17.12.2026 11:55:04.261] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (97ms) {"params":{"stationFrom":4185,"stationTo":4201,"transportType":"train","fromName":"NAVOIY","toName":"TOSHKENT","depDate":"20.12.2026","_updTime":1797490504163},"success":true,"itemsCount":0}
+[17.12.2026 11:55:04.261] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Navoiy -> Toshkent","date":"2026-12-20","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:04.261] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4174,"transportType":"train","fromName":"TOSHKENT","toName":"TERMIZ","depDate":"18.12.2026","_updTime":1797490504261}}
+[17.12.2026 11:55:04.377] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (116ms) {"params":{"stationFrom":4201,"stationTo":4174,"transportType":"train","fromName":"TOSHKENT","toName":"TERMIZ","depDate":"18.12.2026","_updTime":1797490504261},"success":true,"itemsCount":0}
+[17.12.2026 11:55:04.378] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Termiz","date":"2026-12-18","watchesInGroup":2,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:04.379] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Chim","date":"2026-12-22"}}
+[17.12.2026 11:55:04.457] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (1549ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Guzar","date":"2026-12-21"},"success":true,"itemsCount":1}
+[17.12.2026 11:55:04.458] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> G'uzor","date":"2026-12-21","watchesInGroup":2,"totalTrips":1,"rawAvailableTrips":0}
+[17.12.2026 11:55:04.458] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4188,"transportType":"train","fromName":"TOSHKENT","toName":"QARSHI","depDate":"22.12.2026","_updTime":1797490504458}}
+[17.12.2026 11:55:04.460] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (473ms) {"params":{"stationFrom":4201,"stationTo":4360,"transportType":"train","fromName":"TOSHKENT","toName":"QOQON","depDate":"21.12.2026","_updTime":1797490503987},"success":true,"itemsCount":3}
+[17.12.2026 11:55:04.461] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Qoqon","date":"2026-12-21","watchesInGroup":3,"totalTrips":3,"rawAvailableTrips":0}
+[17.12.2026 11:55:04.461] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4174,"stationTo":4177,"transportType":"train","fromName":"TERMIZ","toName":"SAMARQAND","depDate":"18.12.2026","_updTime":1797490504461}}
+[17.12.2026 11:55:04.982] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (521ms) {"params":{"stationFrom":4174,"stationTo":4177,"transportType":"train","fromName":"TERMIZ","toName":"SAMARQAND","depDate":"18.12.2026","_updTime":1797490504461},"success":true,"itemsCount":1}
+[17.12.2026 11:55:04.982] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Termiz -> Samarqand","date":"2026-12-18","watchesInGroup":1,"totalTrips":1,"rawAvailableTrips":1}
+[17.12.2026 11:55:04.989] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (531ms) {"params":{"stationFrom":4201,"stationTo":4188,"transportType":"train","fromName":"TOSHKENT","toName":"QARSHI","depDate":"22.12.2026","_updTime":1797490504458},"success":true,"itemsCount":7}
+[17.12.2026 11:55:04.989] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Qarshi","date":"2026-12-22","watchesInGroup":1,"totalTrips":7,"rawAvailableTrips":3}
+[17.12.2026 11:55:04.990] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4177,"stationTo":4174,"transportType":"train","fromName":"SAMARQAND","toName":"TERMIZ","depDate":"18.12.2026","_updTime":1797490504989}}
+[17.12.2026 11:55:05.117] [INFO] [TG_OUT] sendMessage OK (135ms) {"chatId":7898725510}
+[17.12.2026 11:55:05.117] [INFO] [CRON] NOTIFY_SENT {"watchId":"9c5d2f4e","chatId":7898725510,"matchedTrips":1,"totalFreeSeats":60}
+[17.12.2026 11:55:05.118] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4174,"transportType":"train","fromName":"TOSHKENT","toName":"TERMIZ","depDate":"21.12.2026","_updTime":1797490505118}}
+[17.12.2026 11:55:05.141] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (151ms) {"params":{"stationFrom":4177,"stationTo":4174,"transportType":"train","fromName":"SAMARQAND","toName":"TERMIZ","depDate":"18.12.2026","_updTime":1797490504989},"success":true,"itemsCount":0}
+[17.12.2026 11:55:05.141] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Samarqand -> Termiz","date":"2026-12-18","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:05.141] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4202,"stationTo":4185,"transportType":"train","fromName":"GULISTON","toName":"NAVOIY","depDate":"30.12.2026","_updTime":1797490505141}}
+[17.12.2026 11:55:05.261] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (120ms) {"params":{"stationFrom":4202,"stationTo":4185,"transportType":"train","fromName":"GULISTON","toName":"NAVOIY","depDate":"30.12.2026","_updTime":1797490505141},"success":true,"itemsCount":0}
+[17.12.2026 11:55:05.261] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Guliston -> Navoiy","date":"2026-12-30","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:05.262] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4160,"transportType":"train","fromName":"TOSHKENT","toName":"URGENCH","depDate":"22.12.2026","_updTime":1797490505262}}
+[17.12.2026 11:55:05.383] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (121ms) {"params":{"stationFrom":4201,"stationTo":4160,"transportType":"train","fromName":"TOSHKENT","toName":"URGENCH","depDate":"22.12.2026","_updTime":1797490505262},"success":true,"itemsCount":0}
+[17.12.2026 11:55:05.384] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Urgench","date":"2026-12-22","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:05.384] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4188,"stationTo":4201,"transportType":"train","fromName":"QARSHI","toName":"TOSHKENT","depDate":"18.12.2026","_updTime":1797490505384}}
+[17.12.2026 11:55:05.526] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (142ms) {"params":{"stationFrom":4188,"stationTo":4201,"transportType":"train","fromName":"QARSHI","toName":"TOSHKENT","depDate":"18.12.2026","_updTime":1797490505384},"success":true,"itemsCount":0}
+[17.12.2026 11:55:05.527] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Qarshi -> Toshkent","date":"2026-12-18","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:05.528] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4174,"stationTo":4367,"transportType":"train","fromName":"TERMIZ","toName":"ANDIJON","depDate":"26.12.2026","_updTime":1797490505528}}
+[17.12.2026 11:55:05.732] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (614ms) {"params":{"stationFrom":4201,"stationTo":4174,"transportType":"train","fromName":"TOSHKENT","toName":"TERMIZ","depDate":"21.12.2026","_updTime":1797490505118},"success":true,"itemsCount":2}
+[17.12.2026 11:55:05.733] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Termiz","date":"2026-12-21","watchesInGroup":2,"totalTrips":2,"rawAvailableTrips":0}
+[17.12.2026 11:55:05.733] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4174,"stationTo":4367,"transportType":"train","fromName":"TERMIZ","toName":"ANDIJON","depDate":"25.12.2026","_updTime":1797490505733}}
+[17.12.2026 11:55:05.832] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (99ms) {"params":{"stationFrom":4174,"stationTo":4367,"transportType":"train","fromName":"TERMIZ","toName":"ANDIJON","depDate":"25.12.2026","_updTime":1797490505733},"success":true,"itemsCount":0}
+[17.12.2026 11:55:05.834] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Termiz -> Andijon","date":"2026-12-25","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:05.835] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Shaxrisabz","toNameEn":"Tashkent","date":"2026-12-22"}}
+[17.12.2026 11:55:06.037] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (509ms) {"params":{"stationFrom":4174,"stationTo":4367,"transportType":"train","fromName":"TERMIZ","toName":"ANDIJON","depDate":"26.12.2026","_updTime":1797490505528},"success":true,"itemsCount":1}
+[17.12.2026 11:55:06.037] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Termiz -> Andijon","date":"2026-12-26","watchesInGroup":1,"totalTrips":1,"rawAvailableTrips":1}
+[17.12.2026 11:55:06.037] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Yettitom","date":"2026-12-28"}}
+[17.12.2026 11:55:06.643] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (2264ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Chim","date":"2026-12-22"},"success":true,"itemsCount":1}
+[17.12.2026 11:55:06.645] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Chim","date":"2026-12-22","watchesInGroup":1,"totalTrips":1,"rawAvailableTrips":0}
+[17.12.2026 11:55:06.646] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Shaxrisabz","date":"2026-12-27"}}
+[17.12.2026 11:55:08.319] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (5419ms) {"params":{"fromNameEn":"Termez","toNameEn":"Denov","date":"2026-12-17"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:08.320] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Termiz -> Denov","date":"2026-12-17","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:08.322] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4174,"transportType":"train","fromName":"TOSHKENT","toName":"TERMIZ","depDate":"20.12.2026","_updTime":1797490508321}}
+[17.12.2026 11:55:08.421] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (98ms) {"params":{"stationFrom":4201,"stationTo":4174,"transportType":"train","fromName":"TOSHKENT","toName":"TERMIZ","depDate":"20.12.2026","_updTime":1797490508321},"success":true,"itemsCount":0}
+[17.12.2026 11:55:08.422] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Termiz","date":"2026-12-20","watchesInGroup":2,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:08.423] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4188,"transportType":"train","fromName":"TOSHKENT","toName":"QARSHI","depDate":"25.12.2026","_updTime":1797490508423}}
+[17.12.2026 11:55:08.822] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (2785ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Yettitom","date":"2026-12-28"},"success":true,"itemsCount":2}
+[17.12.2026 11:55:08.823] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Yettitom","date":"2026-12-28","watchesInGroup":1,"totalTrips":2,"rawAvailableTrips":0}
+[17.12.2026 11:55:08.824] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4174,"stationTo":4188,"transportType":"train","fromName":"TERMIZ","toName":"QARSHI","depDate":"18.12.2026","_updTime":1797490508823}}
+[17.12.2026 11:55:08.921] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (97ms) {"params":{"stationFrom":4174,"stationTo":4188,"transportType":"train","fromName":"TERMIZ","toName":"QARSHI","depDate":"18.12.2026","_updTime":1797490508823},"success":true,"itemsCount":0}
+[17.12.2026 11:55:08.922] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Termiz -> Qarshi","date":"2026-12-18","watchesInGroup":2,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:08.923] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4188,"stationTo":4201,"transportType":"train","fromName":"QARSHI","toName":"TOSHKENT","depDate":"22.12.2026","_updTime":1797490508923}}
+[17.12.2026 11:55:09.044] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (121ms) {"params":{"stationFrom":4188,"stationTo":4201,"transportType":"train","fromName":"QARSHI","toName":"TOSHKENT","depDate":"22.12.2026","_updTime":1797490508923},"success":true,"itemsCount":0}
+[17.12.2026 11:55:09.045] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Qarshi -> Toshkent","date":"2026-12-22","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:09.046] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Chirakchi","date":"2026-12-21"}}
+[17.12.2026 11:55:09.060] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (14ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Chirakchi","date":"2026-12-21"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:09.061] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Chiroqchi","date":"2026-12-21","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:09.062] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Shaxrisabz","date":"2026-12-21"}}
+[17.12.2026 11:55:09.173] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (111ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Shaxrisabz","date":"2026-12-21"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:09.174] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Shaxrisabz","date":"2026-12-21","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:09.175] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4188,"stationTo":4174,"transportType":"train","fromName":"QARSHI","toName":"TERMIZ","depDate":"20.12.2026","_updTime":1797490509174}}
+[17.12.2026 11:55:09.214] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (791ms) {"params":{"stationFrom":4201,"stationTo":4188,"transportType":"train","fromName":"TOSHKENT","toName":"QARSHI","depDate":"25.12.2026","_updTime":1797490508423},"success":true,"itemsCount":6}
+[17.12.2026 11:55:09.215] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Qarshi","date":"2026-12-25","watchesInGroup":1,"totalTrips":6,"rawAvailableTrips":0}
+[17.12.2026 11:55:09.215] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Karshi","date":"2026-12-21"}}
+[17.12.2026 11:55:09.685] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (510ms) {"params":{"stationFrom":4188,"stationTo":4174,"transportType":"train","fromName":"QARSHI","toName":"TERMIZ","depDate":"20.12.2026","_updTime":1797490509174},"success":true,"itemsCount":1}
+[17.12.2026 11:55:09.686] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Qarshi -> Termiz","date":"2026-12-20","watchesInGroup":1,"totalTrips":1,"rawAvailableTrips":1}
+[17.12.2026 11:55:09.686] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Yettitom","date":"2026-12-21"}}
+[17.12.2026 11:55:09.699] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (3053ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Shaxrisabz","date":"2026-12-27"},"success":true,"itemsCount":2}
+[17.12.2026 11:55:09.700] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Shaxrisabz","date":"2026-12-27","watchesInGroup":1,"totalTrips":2,"rawAvailableTrips":0}
+[17.12.2026 11:55:09.701] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4174,"transportType":"train","fromName":"TOSHKENT","toName":"TERMIZ","depDate":"17.12.2026","_updTime":1797490509700}}
+[17.12.2026 11:55:09.842] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (141ms) {"params":{"stationFrom":4201,"stationTo":4174,"transportType":"train","fromName":"TOSHKENT","toName":"TERMIZ","depDate":"17.12.2026","_updTime":1797490509700},"success":true,"itemsCount":0}
+[17.12.2026 11:55:09.842] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Termiz","date":"2026-12-17","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:09.843] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4170,"stationTo":4174,"transportType":"train","fromName":"MARGILON","toName":"TERMIZ","depDate":"20.12.2026","_updTime":1797490509842}}
+[17.12.2026 11:55:09.941] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (98ms) {"params":{"stationFrom":4170,"stationTo":4174,"transportType":"train","fromName":"MARGILON","toName":"TERMIZ","depDate":"20.12.2026","_updTime":1797490509842},"success":true,"itemsCount":0}
+[17.12.2026 11:55:09.942] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Margilon -> Termiz","date":"2026-12-20","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:09.944] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4170,"stationTo":4174,"transportType":"train","fromName":"MARGILON","toName":"TERMIZ","depDate":"21.12.2026","_updTime":1797490509944}}
+[17.12.2026 11:55:10.071] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (127ms) {"params":{"stationFrom":4170,"stationTo":4174,"transportType":"train","fromName":"MARGILON","toName":"TERMIZ","depDate":"21.12.2026","_updTime":1797490509944},"success":true,"itemsCount":0}
+[17.12.2026 11:55:10.072] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Margilon -> Termiz","date":"2026-12-21","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:10.074] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4170,"stationTo":4174,"transportType":"train","fromName":"MARGILON","toName":"TERMIZ","depDate":"19.12.2026","_updTime":1797490510073}}
+[17.12.2026 11:55:10.202] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (128ms) {"params":{"stationFrom":4170,"stationTo":4174,"transportType":"train","fromName":"MARGILON","toName":"TERMIZ","depDate":"19.12.2026","_updTime":1797490510073},"success":true,"itemsCount":0}
+[17.12.2026 11:55:10.204] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Margilon -> Termiz","date":"2026-12-19","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:10.204] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4202,"stationTo":4367,"transportType":"train","fromName":"GULISTON","toName":"ANDIJON","depDate":"19.12.2026","_updTime":1797490510204}}
+[17.12.2026 11:55:10.838] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (634ms) {"params":{"stationFrom":4202,"stationTo":4367,"transportType":"train","fromName":"GULISTON","toName":"ANDIJON","depDate":"19.12.2026","_updTime":1797490510204},"success":true,"itemsCount":2}
+[17.12.2026 11:55:10.839] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Guliston -> Andijon","date":"2026-12-19","watchesInGroup":1,"totalTrips":2,"rawAvailableTrips":0}
+[17.12.2026 11:55:10.841] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Karshi","date":"2026-12-30"}}
+[17.12.2026 11:55:12.465] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (6630ms) {"params":{"fromNameEn":"Shaxrisabz","toNameEn":"Tashkent","date":"2026-12-22"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:12.465] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Shaxrisabz -> Toshkent","date":"2026-12-22","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:12.465] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4188,"transportType":"train","fromName":"TOSHKENT","toName":"QARSHI","depDate":"30.12.2026","_updTime":1797490512465}}
+[17.12.2026 11:55:13.079] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (3864ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Karshi","date":"2026-12-21"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:13.080] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Qarshi","date":"2026-12-21","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:13.081] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Karshi","toNameEn":"Tashkent","date":"2026-12-24"}}
+[17.12.2026 11:55:13.227] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (762ms) {"params":{"stationFrom":4201,"stationTo":4188,"transportType":"train","fromName":"TOSHKENT","toName":"QARSHI","depDate":"30.12.2026","_updTime":1797490512465},"success":true,"itemsCount":6}
+[17.12.2026 11:55:13.228] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Qarshi","date":"2026-12-30","watchesInGroup":1,"totalTrips":6,"rawAvailableTrips":0}
+[17.12.2026 11:55:13.228] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Shaxrisabz","date":"2026-12-22"}}
+[17.12.2026 11:55:13.333] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (105ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Shaxrisabz","date":"2026-12-22"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:13.333] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Shaxrisabz","date":"2026-12-22","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:13.333] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4188,"stationTo":4179,"transportType":"train","fromName":"QARSHI","toName":"NAMANGAN","depDate":"12.01.2027","_updTime":1797490513333}}
+[17.12.2026 11:55:13.438] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (105ms) {"params":{"stationFrom":4188,"stationTo":4179,"transportType":"train","fromName":"QARSHI","toName":"NAMANGAN","depDate":"12.01.2027","_updTime":1797490513333},"success":true,"itemsCount":0}
+[17.12.2026 11:55:13.438] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Qarshi -> Namangan","date":"2027-01-12","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:13.439] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4188,"transportType":"train","fromName":"TOSHKENT","toName":"QARSHI","depDate":"21.12.2026","_updTime":1797490513439}}
+[17.12.2026 11:55:13.540] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (101ms) {"params":{"stationFrom":4201,"stationTo":4188,"transportType":"train","fromName":"TOSHKENT","toName":"QARSHI","depDate":"21.12.2026","_updTime":1797490513439},"success":true,"itemsCount":0}
+[17.12.2026 11:55:13.541] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Qarshi","date":"2026-12-21","watchesInGroup":2,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:13.541] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4188,"transportType":"train","fromName":"TOSHKENT","toName":"QARSHI","depDate":"20.12.2026","_updTime":1797490513541}}
+[17.12.2026 11:55:13.652] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (111ms) {"params":{"stationFrom":4201,"stationTo":4188,"transportType":"train","fromName":"TOSHKENT","toName":"QARSHI","depDate":"20.12.2026","_updTime":1797490513541},"success":true,"itemsCount":0}
+[17.12.2026 11:55:13.653] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Qarshi","date":"2026-12-20","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:13.653] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4188,"transportType":"train","fromName":"TOSHKENT","toName":"QARSHI","depDate":"19.12.2026","_updTime":1797490513653}}
+[17.12.2026 11:55:13.680] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (3994ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Yettitom","date":"2026-12-21"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:13.681] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Yettitom","date":"2026-12-21","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:13.683] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4188,"stationTo":4177,"transportType":"train","fromName":"QARSHI","toName":"SAMARQAND","depDate":"25.12.2026","_updTime":1797490513682}}
+[17.12.2026 11:55:13.783] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (100ms) {"params":{"stationFrom":4188,"stationTo":4177,"transportType":"train","fromName":"QARSHI","toName":"SAMARQAND","depDate":"25.12.2026","_updTime":1797490513682},"success":true,"itemsCount":0}
+[17.12.2026 11:55:13.784] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Qarshi -> Samarqand","date":"2026-12-25","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:13.784] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4201,"stationTo":4174,"transportType":"train","fromName":"TOSHKENT","toName":"TERMIZ","depDate":"19.12.2026","_updTime":1797490513784}}
+[17.12.2026 11:55:13.915] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (131ms) {"params":{"stationFrom":4201,"stationTo":4174,"transportType":"train","fromName":"TOSHKENT","toName":"TERMIZ","depDate":"19.12.2026","_updTime":1797490513784},"success":true,"itemsCount":0}
+[17.12.2026 11:55:13.916] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Termiz","date":"2026-12-19","watchesInGroup":2,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:13.916] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Angor","date":"2026-12-19"}}
+[17.12.2026 11:55:14.051] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (398ms) {"params":{"stationFrom":4201,"stationTo":4188,"transportType":"train","fromName":"TOSHKENT","toName":"QARSHI","depDate":"19.12.2026","_updTime":1797490513653},"success":true,"itemsCount":5}
+[17.12.2026 11:55:14.052] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Toshkent -> Qarshi","date":"2026-12-19","watchesInGroup":3,"totalTrips":5,"rawAvailableTrips":1}
+[17.12.2026 11:55:14.116] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (3276ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Karshi","date":"2026-12-30"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:14.117] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Qarshi","date":"2026-12-30","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:14.117] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Sherabad","toNameEn":"Sherabad","date":"2026-12-19"}}
+[17.12.2026 11:55:14.403] [INFO] [TG_OUT] sendMessage OK (351ms) {"chatId":1326413694}
+[17.12.2026 11:55:14.403] [INFO] [CRON] NOTIFY_SENT {"watchId":"279ada2f","chatId":1326413694,"matchedTrips":1,"totalFreeSeats":28}
+[17.12.2026 11:55:14.759] [INFO] [TG_OUT] sendMessage OK (356ms) {"chatId":830241767}
+[17.12.2026 11:55:14.760] [INFO] [CRON] NOTIFY_SENT {"watchId":"97ca3dd4","chatId":830241767,"matchedTrips":1,"totalFreeSeats":28}
+[17.12.2026 11:55:14.891] [INFO] [TG_OUT] sendMessage OK (131ms) {"chatId":6769393909}
+[17.12.2026 11:55:14.892] [INFO] [CRON] NOTIFY_SENT {"watchId":"68aa50b1","chatId":6769393909,"matchedTrips":1,"totalFreeSeats":28}
+[17.12.2026 11:55:14.892] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Sherabad","date":"2026-12-20"}}
+[17.12.2026 11:55:15.196] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (1280ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Angor","date":"2026-12-19"},"success":true,"itemsCount":6}
+[17.12.2026 11:55:15.197] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Angor","date":"2026-12-19","watchesInGroup":1,"totalTrips":6,"rawAvailableTrips":0}
+[17.12.2026 11:55:15.197] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Termez","date":"2026-12-19"}}
+[17.12.2026 11:55:15.808] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (916ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Sherabad","date":"2026-12-20"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:15.809] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Sherobod","date":"2026-12-20","watchesInGroup":3,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:15.810] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Sherabad","toNameEn":"Tashkent","date":"2026-12-20"}}
+[17.12.2026 11:55:16.017] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (820ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Termez","date":"2026-12-19"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:16.019] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Termiz","date":"2026-12-19","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:16.019] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Sherabad","date":"2026-12-21"}}
+[17.12.2026 11:55:16.748] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (729ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Sherabad","date":"2026-12-21"},"success":true,"itemsCount":3}
+[17.12.2026 11:55:16.749] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Sherobod","date":"2026-12-21","watchesInGroup":1,"totalTrips":3,"rawAvailableTrips":0}
+[17.12.2026 11:55:16.751] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Sherabad","toNameEn":"Termez","date":"2026-12-21"}}
+[17.12.2026 11:55:16.765] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (14ms) {"params":{"fromNameEn":"Sherabad","toNameEn":"Termez","date":"2026-12-21"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:16.766] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Sherobod -> Termiz","date":"2026-12-21","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:16.768] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4174,"stationTo":4201,"transportType":"train","fromName":"TERMIZ","toName":"TOSHKENT","depDate":"22.12.2026","_updTime":1797490516767}}
+[17.12.2026 11:55:17.462] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (695ms) {"params":{"stationFrom":4174,"stationTo":4201,"transportType":"train","fromName":"TERMIZ","toName":"TOSHKENT","depDate":"22.12.2026","_updTime":1797490516767},"success":true,"itemsCount":2}
+[17.12.2026 11:55:17.462] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Termiz -> Toshkent","date":"2026-12-22","watchesInGroup":1,"totalTrips":2,"rawAvailableTrips":0}
+[17.12.2026 11:55:17.462] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4174,"stationTo":4201,"transportType":"train","fromName":"TERMIZ","toName":"TOSHKENT","depDate":"06.01.2027","_updTime":1797490517462}}
+[17.12.2026 11:55:17.559] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (97ms) {"params":{"stationFrom":4174,"stationTo":4201,"transportType":"train","fromName":"TERMIZ","toName":"TOSHKENT","depDate":"06.01.2027","_updTime":1797490517462},"success":true,"itemsCount":0}
+[17.12.2026 11:55:17.560] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Termiz -> Toshkent","date":"2027-01-06","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:17.561] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Derbent","date":"2026-12-19"}}
+[17.12.2026 11:55:18.335] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (774ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Derbent","date":"2026-12-19"},"success":true,"itemsCount":1}
+[17.12.2026 11:55:18.335] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Darband","date":"2026-12-19","watchesInGroup":1,"totalTrips":1,"rawAvailableTrips":0}
+[17.12.2026 11:55:18.335] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/eticket/railways/search/trains {"params":{"stationFrom":4174,"stationTo":4201,"transportType":"train","fromName":"TERMIZ","toName":"TOSHKENT","depDate":"05.02.2027","_updTime":1797490518335}}
+[17.12.2026 11:55:18.481] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/eticket/railways/search/trains 200 (146ms) {"params":{"stationFrom":4174,"stationTo":4201,"transportType":"train","fromName":"TERMIZ","toName":"TOSHKENT","depDate":"05.02.2027","_updTime":1797490518335},"success":true,"itemsCount":0}
+[17.12.2026 11:55:18.481] [INFO] [CRON] ROUTE_CHECKED {"type":"train","route":"Termiz -> Toshkent","date":"2027-02-05","watchesInGroup":1,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:18.482] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Denov","toNameEn":"Tashkent","date":"2026-12-22"}}
+[17.12.2026 11:55:19.106] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (624ms) {"params":{"fromNameEn":"Denov","toNameEn":"Tashkent","date":"2026-12-22"},"success":true,"itemsCount":3}
+[17.12.2026 11:55:19.107] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Denov -> Toshkent","date":"2026-12-22","watchesInGroup":1,"totalTrips":3,"rawAvailableTrips":3}
+[17.12.2026 11:55:19.108] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/trips/list {"params":{"fromNameEn":"Tashkent","toNameEn":"Sherabad","date":"2026-12-19"}}
+[17.12.2026 11:55:19.442] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (6361ms) {"params":{"fromNameEn":"Karshi","toNameEn":"Tashkent","date":"2026-12-24"},"success":true,"itemsCount":2}
+[17.12.2026 11:55:19.443] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Qarshi -> Toshkent","date":"2026-12-24","watchesInGroup":1,"totalTrips":2,"rawAvailableTrips":2}
+[17.12.2026 11:55:19.817] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (709ms) {"params":{"fromNameEn":"Tashkent","toNameEn":"Sherabad","date":"2026-12-19"},"success":true,"itemsCount":5}
+[17.12.2026 11:55:19.818] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Toshkent -> Sherobod","date":"2026-12-19","watchesInGroup":1,"totalTrips":5,"rawAvailableTrips":0}
+[17.12.2026 11:55:20.425] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (6308ms) {"params":{"fromNameEn":"Sherabad","toNameEn":"Sherabad","date":"2026-12-19"},"success":true,"itemsCount":0}
+[17.12.2026 11:55:20.426] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Sherobod -> Sherobod","date":"2026-12-19","watchesInGroup":3,"totalTrips":0,"rawAvailableTrips":0}
+[17.12.2026 11:55:21.999] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/trips/list 200 (6189ms) {"params":{"fromNameEn":"Sherabad","toNameEn":"Tashkent","date":"2026-12-20"},"success":true,"itemsCount":3}
+[17.12.2026 11:55:22.001] [INFO] [CRON] ROUTE_CHECKED {"type":"bus","route":"Sherobod -> Toshkent","date":"2026-12-20","watchesInGroup":1,"totalTrips":3,"rawAvailableTrips":3}
+[17.12.2026 11:55:22.007] [INFO] [CRON] TICK_END {"activeWatches":94,"uniqueRoutes":71,"notificationsSent":6,"routeErrors":0,"durationMs":21998}
+[17.12.2026 11:56:11.123] [INFO] [TG_IN] message {"updateId":561181817,"chatId":6792589536,"payload":"❓ Yordam","user":{"userId":6792589536,"firstName":"Бобировна"}}
+[17.12.2026 11:56:11.291] [INFO] [TG_OUT] sendMessage OK (166ms) {"chatId":6792589536}
+[17.12.2026 11:56:19.232] [INFO] [TG_IN] command {"updateId":561181818,"chatId":6792589536,"payload":"/list","user":{"userId":6792589536,"firstName":"Бобировна"}}
+[17.12.2026 11:56:19.662] [INFO] [TG_OUT] sendMessage OK (428ms) {"chatId":6792589536}
+[17.12.2026 11:56:29.625] [INFO] [TG_IN] callback_query {"updateId":561181819,"chatId":6792589536,"payload":"menu:home","user":{"userId":6792589536,"firstName":"Бобировна"}}
+[17.12.2026 11:56:29.971] [INFO] [TG_OUT] answerCallbackQuery OK (345ms)
+[17.12.2026 11:56:30.103] [INFO] [TG_OUT] editMessageText OK (130ms) {"chatId":6792589536,"messageId":794}
+[17.12.2026 11:56:32.367] [INFO] [TG_IN] message {"updateId":561181820,"chatId":6792589536,"payload":"🚌 Avtobus","user":{"userId":6792589536,"firstName":"Бобировна"}}
+[17.12.2026 11:56:32.506] [INFO] [TG_OUT] sendMessage OK (137ms) {"chatId":6792589536}
+[17.12.2026 11:56:37.044] [INFO] [TG_IN] message {"updateId":561181821,"chatId":6792589536,"payload":"❓ Yordam","user":{"userId":6792589536,"firstName":"Бобировна"}}
+[17.12.2026 11:56:37.371] [INFO] [TG_OUT] sendMessage OK (326ms) {"chatId":6792589536}
+[17.12.2026 11:56:46.207] [INFO] [TG_IN] message {"updateId":561181822,"chatId":6792589536,"payload":"❓ Yordam","user":{"userId":6792589536,"firstName":"Бобировна"}}
+[17.12.2026 11:56:46.562] [INFO] [TG_OUT] sendMessage OK (353ms) {"chatId":6792589536}
+[17.12.2026 11:56:52.554] [INFO] [TG_IN] command {"updateId":561181823,"chatId":6792589536,"payload":"/bus","user":{"userId":6792589536,"firstName":"Бобировна"}}
+[17.12.2026 11:56:52.893] [INFO] [TG_OUT] sendMessage OK (337ms) {"chatId":6792589536}
+[17.12.2026 11:58:02.995] [INFO] [TG_IN] command {"updateId":561181824,"chatId":1390135343,"payload":"/start","user":{"userId":1390135343,"username":"Qobiloga","firstName":"Qobil"}}
+[17.12.2026 11:58:03.318] [INFO] [TG_OUT] sendMessage OK (313ms) {"chatId":1390135343}
+[17.12.2026 11:58:05.905] [INFO] [TG_IN] message {"updateId":561181825,"chatId":1390135343,"payload":"🚌 Avtobus","user":{"userId":1390135343,"username":"Qobiloga","firstName":"Qobil"}}
+[17.12.2026 11:58:05.907] [INFO] [ATTO_HTTP_REQ] GET /v1.0/customer/avtoticket/stations/list {"params":{}}
+[17.12.2026 11:58:05.979] [INFO] [ATTO_HTTP_RES] GET /v1.0/customer/avtoticket/stations/list 200 (72ms) {"params":{},"success":true,"itemsCount":42}
+[17.12.2026 11:58:06.180] [INFO] [TG_OUT] sendMessage OK (199ms) {"chatId":1390135343}
+[17.12.2026 11:58:10.075] [INFO] [TG_IN] callback_query {"updateId":561181826,"chatId":1390135343,"payload":"lf:28","user":{"userId":1390135343,"username":"Qobiloga","firstName":"Qobil"}}
+[17.12.2026 11:58:10.190] [INFO] [TG_OUT] answerCallbackQuery OK (114ms)
+[17.12.2026 11:58:10.313] [INFO] [TG_OUT] editMessageText OK (119ms) {"chatId":1390135343,"messageId":806}
+[17.12.2026 11:58:13.545] [INFO] [TG_IN] callback_query {"updateId":561181827,"chatId":1390135343,"payload":"menu:bus","user":{"userId":1390135343,"username":"Qobiloga","firstName":"Qobil"}}
+[17.12.2026 11:58:13.646] [INFO] [TG_OUT] answerCallbackQuery OK (100ms)
+[17.12.2026 11:58:13.837] [INFO] [TG_OUT] editMessageText OK (184ms) {"chatId":1390135343,"messageId":806}
+[17.12.2026 11:58:15.056] [INFO] [TG_IN] callback_query {"updateId":561181828,"chatId":1390135343,"payload":"lf:1","user":{"userId":1390135343,"username":"Qobiloga","firstName":"Qobil"}}
+[17.12.2026 11:58:15.155] [INFO] [TG_OUT] answerCallbackQuery OK (98ms)
+[17.12.2026 11:58:15.278] [INFO] [TG_OUT] editMessageText OK (121ms) {"chatId":1390135343,"messageId":806}
+[17.12.2026 11:58:16.571] [INFO] [TG_IN] callback_query {"updateId":561181829,"chatId":1390135343,"payload":"sf:0","user":{"userId":1390135343,"username":"Qobiloga","firstName":"Qobil"}}
+[17.12.2026 11:58:16.673] [INFO] [TG_OUT] answerCallbackQuery OK (102ms)
+[17.12.2026 11:58:16.825] [INFO] [TG_OUT] editMessageText OK (152ms) {"chatId":1390135343,"messageId":806}
+[17.12.2026 11:58:23.621] [INFO] [TG_IN] callback_query {"updateId":561181830,"chatId":1390135343,"payload":"lf:1","user":{"userId":1390135343,"username":"Qobiloga","firstName":"Qobil"}}
+[17.12.2026 11:58:23.755] [INFO] [TG_OUT] answerCallbackQuery OK (133ms)
+[17.12.2026 11:58:24.098] [INFO] [TG_OUT] editMessageText OK (342ms) {"chatId":1390135343,"messageId":806}
+[17.12.2026 11:58:26.387] [INFO] [TG_IN] callback_query {"updateId":561181831,"chatId":1390135343,"payload":"menu:bus","user":{"userId":1390135343,"username":"Qobiloga","firstName":"Qobil"}}
+[17.12.2026 11:58:26.488] [INFO] [TG_OUT] answerCallbackQuery OK (100ms)
+[17.12.2026 11:58:26.602] [INFO] [TG_OUT] editMessageText OK (113ms) {"chatId":1390135343,"messageId":806}
+[17.12.2026 11:58:37.161] [INFO] [TG_IN] message {"updateId":561181832,"chatId":5887061714,"payload":"📊 Statistika","user":{"userId":5887061714,"username":"oz0dkh","firstName":"_Ozodbek"}}
+[17.12.2026 11:58:37.567] [INFO] [TG_OUT] sendMessage OK (356ms) {"chatId":5887061714}
+[17.12.2026 11:58:42.694] [INFO] [TG_IN] callback_query {"updateId":561181833,"chatId":8428721408,"payload":"menu:bus","user":{"userId":8428721408,"firstName":"Мухиддин"}}
+[17.12.2026 11:58:43.112] [INFO] [TG_OUT] answerCallbackQuery OK (417ms)
+[17.12.2026 11:58:43.408] [INFO] [TG_OUT] editMessageText OK (291ms) {"chatId":8428721408,"messageId":413}
+[17.12.2026 11:58:43.520] [INFO] [TG_IN] callback_query {"updateId":561181834,"chatId":1390135343,"payload":"lf:28","user":{"userId":1390135343,"username":"Qobiloga","firstName":"Qobil"}}
+[17.12.2026 11:58:43.669] [INFO] [TG_OUT] answerCallbackQuery OK (148ms)
+[17.12.2026 11:58:43.793] [INFO] [TG_OUT] editMessageText OK (121ms) {"chatId":1390135343,"messageId":806}
+[17.12.2026 11:58:45.644] [INFO] [TG_IN] callback_query {"updateId":561181835,"chatId":8428721408,"payload":"lf:1","user":{"userId":8428721408,"firstName":"Мухиддин"}}
+[17.12.2026 11:58:45.763] [INFO] [TG_OUT] answerCallbackQuery OK (116ms)
+[17.12.2026 11:58:45.887] [INFO] [TG_OUT] editMessageText OK (124ms) {"chatId":8428721408,"messageId":413}
+[17.12.2026 11:58:48.525] [INFO] [APP] SIGINT qabul qilindi, bot va cron to'xtatilmoqda
