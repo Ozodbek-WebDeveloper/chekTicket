@@ -1,0 +1,70 @@
+[17.12.2026 09:30:01.414] [ERROR] [TG_OUT_ERR] getUpdates FAILED (1368ms) {"error":{"name":"AbortError","message":"This operation was aborted","code":20}}
+[17.12.2026 09:35:03.594] [ERROR] [TG_OUT_ERR] getChat FAILED (839ms) {"chatId":8246845003,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:04.408] [ERROR] [TG_OUT_ERR] getChat FAILED (720ms) {"chatId":848183926,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:05.247] [ERROR] [TG_OUT_ERR] getChat FAILED (799ms) {"chatId":754675676,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:05.912] [ERROR] [TG_OUT_ERR] getChat FAILED (623ms) {"chatId":753025686,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:06.772] [ERROR] [TG_OUT_ERR] getChat FAILED (815ms) {"chatId":8178777034,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:07.462] [ERROR] [TG_OUT_ERR] getChat FAILED (651ms) {"chatId":1335499629,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:08.237] [ERROR] [TG_OUT_ERR] getChat FAILED (725ms) {"chatId":1943151961,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:09.050] [ERROR] [TG_OUT_ERR] getChat FAILED (775ms) {"chatId":8918331935,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:09.709] [ERROR] [TG_OUT_ERR] getChat FAILED (607ms) {"chatId":89106683,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:10.353] [ERROR] [TG_OUT_ERR] getChat FAILED (597ms) {"chatId":8004470883,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:11.076] [ERROR] [TG_OUT_ERR] getChat FAILED (673ms) {"chatId":8581277532,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:11.899] [ERROR] [TG_OUT_ERR] getChat FAILED (780ms) {"chatId":401130108,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:12.605] [ERROR] [TG_OUT_ERR] getChat FAILED (663ms) {"chatId":7604477387,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:13.521] [ERROR] [TG_OUT_ERR] getChat FAILED (866ms) {"chatId":7854395514,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:14.380] [ERROR] [TG_OUT_ERR] getChat FAILED (821ms) {"chatId":405144154,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:15.040] [ERROR] [TG_OUT_ERR] getChat FAILED (611ms) {"chatId":5974641032,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:15.773] [ERROR] [TG_OUT_ERR] getChat FAILED (689ms) {"chatId":8613832053,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:16.527] [ERROR] [TG_OUT_ERR] getChat FAILED (710ms) {"chatId":7898725510,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:17.185] [ERROR] [TG_OUT_ERR] getChat FAILED (623ms) {"chatId":2064664495,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:18.157] [ERROR] [TG_OUT_ERR] getChat FAILED (926ms) {"chatId":1532294171,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:19.017] [ERROR] [TG_OUT_ERR] getChat FAILED (808ms) {"chatId":394782295,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:19.661] [ERROR] [TG_OUT_ERR] getChat FAILED (595ms) {"chatId":7818939184,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:20.257] [ERROR] [TG_OUT_ERR] getChat FAILED (552ms) {"chatId":8564277214,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:20.946] [ERROR] [TG_OUT_ERR] getChat FAILED (650ms) {"chatId":6201619290,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:21.630] [ERROR] [TG_OUT_ERR] getChat FAILED (649ms) {"chatId":1398966053,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:22.338] [ERROR] [TG_OUT_ERR] getChat FAILED (670ms) {"chatId":794711768,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:23.219] [ERROR] [TG_OUT_ERR] getChat FAILED (835ms) {"chatId":8927000844,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:24.011] [ERROR] [TG_OUT_ERR] getChat FAILED (755ms) {"chatId":571645105,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:24.650] [ERROR] [TG_OUT_ERR] getChat FAILED (595ms) {"chatId":7073748873,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:25.506] [ERROR] [TG_OUT_ERR] getChat FAILED (813ms) {"chatId":763169629,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:26.136] [ERROR] [TG_OUT_ERR] getChat FAILED (586ms) {"chatId":150590941,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:27.051] [ERROR] [TG_OUT_ERR] getChat FAILED (876ms) {"chatId":2065654783,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:27.675] [ERROR] [TG_OUT_ERR] getChat FAILED (583ms) {"chatId":1795895417,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:28.320] [ERROR] [TG_OUT_ERR] getChat FAILED (608ms) {"chatId":650043836,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:29.016] [ERROR] [TG_OUT_ERR] getChat FAILED (652ms) {"chatId":7872178565,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:29.862] [ERROR] [TG_OUT_ERR] getChat FAILED (799ms) {"chatId":1970666184,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:30.695] [ERROR] [TG_OUT_ERR] getChat FAILED (791ms) {"chatId":8428721408,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:31.298] [ERROR] [TG_OUT_ERR] getChat FAILED (553ms) {"chatId":2141902520,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:32.078] [ERROR] [TG_OUT_ERR] getChat FAILED (742ms) {"chatId":1603068466,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:32.744] [ERROR] [TG_OUT_ERR] getChat FAILED (630ms) {"chatId":1326413694,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:33.332] [ERROR] [TG_OUT_ERR] getChat FAILED (549ms) {"chatId":623703462,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:34.026] [ERROR] [TG_OUT_ERR] getChat FAILED (654ms) {"chatId":969722062,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:34.893] [ERROR] [TG_OUT_ERR] getChat FAILED (822ms) {"chatId":5567423168,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:35.499] [ERROR] [TG_OUT_ERR] getChat FAILED (569ms) {"chatId":830241767,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:36.264] [ERROR] [TG_OUT_ERR] getChat FAILED (728ms) {"chatId":7792606590,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:36.932] [ERROR] [TG_OUT_ERR] getChat FAILED (626ms) {"chatId":6769393909,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:35:37.743] [ERROR] [TG_OUT_ERR] getChat FAILED (766ms) {"chatId":8266361194,"error":{"name":"NetworkError","message":"Network request failed: getChat","code":"EFETCH"}}
+[17.12.2026 09:37:03.016] [ERROR] [TG_OUT_ERR] sendMessage FAILED (109ms) {"chatId":8564277214,"error":{"name":"TelegramApiError","message":"403: Forbidden: bot was blocked by the user","code":"ETELEGRAM"}}
+[17.12.2026 09:37:03.018] [ERROR] [CRON] NOTIFY_ERROR {"watchId":"09958a79","chatId":8564277214,"error":{"name":"TelegramApiError","message":"403: Forbidden: bot was blocked by the user","code":"ETELEGRAM"}}
+[17.12.2026 09:50:38.818] [ERROR] [ATTO_HTTP_ERR] GET /v1.0/customer/eticket/railways/search/trains FAILED (15015ms) {"params":{"stationFrom":4201,"stationTo":4174,"transportType":"train","fromName":"TOSHKENT","toName":"TERMIZ","depDate":"30.12.2026","_updTime":1797483023803},"error":{"name":"AxiosError","message":"timeout of 15000ms exceeded","code":"ECONNABORTED"}}
+[17.12.2026 09:50:38.819] [ERROR] [CRON] ROUTE_ERROR {"type":"train","route":"Toshkent -> Termiz","date":"2026-12-30","error":{"name":"AxiosError","message":"timeout of 15000ms exceeded","code":"ECONNABORTED"}}
+[17.12.2026 09:52:02.094] [ERROR] [TG_OUT_ERR] sendMessage FAILED (113ms) {"chatId":8564277214,"error":{"name":"TelegramApiError","message":"403: Forbidden: bot was blocked by the user","code":"ETELEGRAM"}}
+[17.12.2026 09:52:02.095] [ERROR] [CRON] NOTIFY_ERROR {"watchId":"09958a79","chatId":8564277214,"error":{"name":"TelegramApiError","message":"403: Forbidden: bot was blocked by the user","code":"ETELEGRAM"}}
+[17.12.2026 10:30:32.604] [ERROR] [TG_OUT_ERR] sendMessage FAILED (313ms) {"chatId":8564277214,"error":{"name":"TelegramApiError","message":"403: Forbidden: bot was blocked by the user","code":"ETELEGRAM"}}
+[17.12.2026 10:30:32.606] [ERROR] [CRON] NOTIFY_ERROR {"watchId":"09958a79","chatId":8564277214,"error":{"name":"TelegramApiError","message":"403: Forbidden: bot was blocked by the user","code":"ETELEGRAM"}}
+[17.12.2026 10:35:46.563] [ERROR] [TG_OUT_ERR] getUpdates FAILED (21120ms) {"error":{"name":"AbortError","message":"This operation was aborted","code":20}}
+[17.12.2026 10:36:38.613] [ERROR] [TG_OUT_ERR] sendMessage FAILED (112ms) {"chatId":8564277214,"error":{"name":"TelegramApiError","message":"403: Forbidden: bot was blocked by the user","code":"ETELEGRAM"}}
+[17.12.2026 10:36:38.616] [WARN] [USER] BLOCKED {"chatId":8564277214}
+[17.12.2026 10:36:38.617] [WARN] [CRON] USER_BLOCKED_SKIPPED {"watchId":"09958a79","chatId":8564277214}
+[17.12.2026 10:36:41.239] [ERROR] [TG_OUT_ERR] editMessageText FAILED (109ms) {"chatId":8454430559,"error":{"name":"TelegramApiError","message":"400: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message","code":"ETELEGRAM"}}
+[17.12.2026 10:46:09.734] [ERROR] [TG_OUT_ERR] editMessageText FAILED (3410ms) {"chatId":540626508,"error":{"name":"TelegramApiError","message":"400: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message","code":"ETELEGRAM"}}
+[17.12.2026 10:47:56.066] [ERROR] [TG_OUT_ERR] editMessageText FAILED (121ms) {"chatId":5006631599,"error":{"name":"TelegramApiError","message":"400: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message","code":"ETELEGRAM"}}
+[17.12.2026 11:00:16.193] [ERROR] [ATTO_HTTP_ERR] GET /v1.0/customer/eticket/railways/search/trains FAILED (15021ms) {"params":{"stationFrom":4201,"stationTo":4174,"transportType":"train","fromName":"TOSHKENT","toName":"TERMIZ","depDate":"30.12.2026","_updTime":1797487201171},"error":{"name":"AxiosError","message":"timeout of 15000ms exceeded","code":"ECONNABORTED"}}
+[17.12.2026 11:00:16.197] [ERROR] [CRON] ROUTE_ERROR {"type":"train","route":"Toshkent -> Termiz","date":"2026-12-30","error":{"name":"AxiosError","message":"timeout of 15000ms exceeded","code":"ECONNABORTED"}}
+[17.12.2026 11:19:43.755] [ERROR] [TG_OUT_ERR] editMessageText FAILED (310ms) {"chatId":526415426,"error":{"name":"TelegramApiError","message":"400: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message","code":"ETELEGRAM"}}
+[17.12.2026 11:21:27.784] [ERROR] [TG_OUT_ERR] editMessageText FAILED (315ms) {"chatId":8690352576,"error":{"name":"TelegramApiError","message":"400: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message","code":"ETELEGRAM"}}
+[17.12.2026 11:25:19.688] [ERROR] [TG_OUT_ERR] sendMessage FAILED (297ms) {"chatId":5974641032,"error":{"name":"TelegramApiError","message":"403: Forbidden: bot was blocked by the user","code":"ETELEGRAM"}}
+[17.12.2026 11:25:19.692] [WARN] [USER] BLOCKED {"chatId":5974641032}
+[17.12.2026 11:25:19.697] [WARN] [CRON] USER_BLOCKED_SKIPPED {"watchId":"53ca56ab","chatId":5974641032}
